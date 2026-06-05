@@ -6,6 +6,9 @@
 ![Python](https://img.shields.io/badge/python-3.8%2B-blue.svg)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.100%2B-009688.svg)
 
+<img width="1902" height="934" alt="image" src="https://github.com/user-attachments/assets/1b04de51-f222-4f65-a49d-c33a9f2facd9" />
+
+
 ## ✨ Features
 
 - 🖼️ **Image Background Removal**: Supports PNG, JPG, WEBP with high precision.
